@@ -1,0 +1,33 @@
+# SigmaOS-mesg — Current Working & Connection Status
+
+## Component
+
+- **Name:** SigmaOS-mesg
+- **Description:** mesg(1)-compatible logged-in users reporter
+- **Manifest:** `COMPONENT.toml`
+- **Agent rules:** `AGENTS.md`
+
+## Working status
+
+- Implementation: Rust crate (`src/lib.rs` + `src/main.rs`), real working code — no stubs.
+- Verification gates: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check`.
+- Tests: 7 AAA-pattern integration tests under `tests/` covering rpmatch locale yes/no matching, tty detection, help/version/error paths.
+- Differential verification: byte-identical stdout/stderr/exit status vs GNU coreutils `mesg` 9.4 across all options (`-a -b -d -H -l -p -q -r -s -t -T -u`, `--lookup`, `-m`/`am i`) on `/var/run/utmp` and `/var/log/wtmp`, plus help/version/error paths.
+- Faithful port of util-linux `mesg.c` + `lib/ttyutils.c` + glibc `rpmatch(3)`: stdin/stdout/stderr tty detection, ttyname `/proc/self/fd` fallback, `is y`/`is n` query via S_IWGRP|S_IWOTH, fchmod mode change, and locale YESEXPR/NOEXPR regex matching.
+
+## Contract
+
+- Provides:  mesg, sigmaos-mesg
+- Depends on:  
+- Interconnect hook: `tools-sigmaos.sh`
+
+## Connection status
+
+- Part of the SigmaOS multi-repository component ecosystem; single `main` branch per repository.
+- Cross-component wiring is declared in `COMPONENT.toml` ([contract] provides/depends_on) and exercised through `tools-sigmaos.sh`.
+- Gaps and next milestones are tracked in `COMPONENT.toml` ([maturity]) and the project wiki.
+
+## AI agent rules for future development
+
+See `AGENTS.md` — it is the authoritative rule set (build/test gates, no-unsafe, AAA tests,
+GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure defaults).

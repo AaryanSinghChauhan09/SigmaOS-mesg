@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-mesg"
+tier = 2
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "mesg(1)-compatible terminal write-access control"
+upstream = []
+
+[contract]
+provides = ["mesg", "sigmaos-mesg"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test; byte-identical stdout/stderr/exit status vs util-linux mesg 2.39.3 inside a pty across the option surface and y/n operand matching"
+next_milestone = "Maintained"
