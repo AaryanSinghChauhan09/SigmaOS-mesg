@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - mesg(1)-compatible terminal write-access control
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-mesg-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
