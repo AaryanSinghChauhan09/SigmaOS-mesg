@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mesg-maintenance
-description: Maintain SigmaOS-mesg (system): mesg(1)-compatible terminal write-access control
+description: "Maintain SigmaOS-mesg (system): mesg(1)-compatible terminal write-access control"
 ---
 
 # SigmaOS-mesg Maintenance & Parity Skill
