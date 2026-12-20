@@ -7,18 +7,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-mesg
-- **Description:** mesg(1)-compatible logged-in users reporter
-- **Implementation:** Rust crate — 2 source file(s), ~113 LOC
+- **Description:** mesg(1)-compatible terminal write-access control
+- **Implementation:** Rust crate — 2 source file(s), ~353 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: add current working and connection status (2026-12-12)
+- **Last commit:** chore: regenerate agent skills and rules from canonical generator (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
 
-- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-mesg.git
+- **Origin:** (no origin)
 - **Unpushed commits:** 0
-- **Registry:** declared in COMPONENTS.toml
+- **Registry:** NOT in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** mesg, sigmaos-mesg
 - **Depends on:** —
@@ -43,3 +43,7 @@ Fleet-wide rules (apply to every change in this repo):
 - Never commit secrets/keys/tokens — env vars or a secret manager only.
 - Component docs live in the GitHub Wiki; this file is generated status,
   not prose documentation.
+- SigmaOS ships Arch-derived and Debian-derived (trixie) tracks. For
+  Debian-edition work follow the readiness gates in `STATUS.md`
+  (§4.1/§4.1a): d-i preseed parity, `--dry-run`-first destructive ops,
+  lintian/piuparts gates, signed `InRelease`, snapshot pinning.
