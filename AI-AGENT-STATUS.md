@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-mesg
 - **Description:** mesg(1)-compatible terminal write-access control
-- **Implementation:** Rust crate — 2 source file(s), ~353 LOC
+- **Implementation:** Rust — 3 source file(s), ~425 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(readme): document real CLI surface (2026-12-21)
@@ -16,7 +16,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## Connection status
 
-- **Origin:** (no origin)
+- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-mesg.git
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
