@@ -3,7 +3,7 @@
 ## Component
 
 - **Name:** SigmaOS-mesg
-- **Description:** mesg(1)-compatible logged-in users reporter
+- **Description:** mesg(1)-compatible terminal write-access control
 - **Manifest:** `COMPONENT.toml`
 - **Agent rules:** `AGENTS.md`
 
