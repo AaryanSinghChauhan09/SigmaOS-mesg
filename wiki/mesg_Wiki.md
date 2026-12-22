@@ -6,7 +6,7 @@ mesg(1)-compatible terminal write-access control
 
 SigmaOS-mesg is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `mesg` `sigmaos-mesg`
+**Provides:** `mesg`, `sigmaos-mesg`
 
 **Depends on:** (none)
 
