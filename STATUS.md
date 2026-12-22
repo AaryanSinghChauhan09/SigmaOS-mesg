@@ -17,7 +17,7 @@
 
 ## Contract
 
-- Provides:  mesg, sigmaos-mesg
+- Provides:  `mesg`, `sigmaos-mesg`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
