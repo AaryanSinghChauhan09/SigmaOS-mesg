@@ -13,7 +13,7 @@
 - Verification gates: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check`.
 - Tests: 7 AAA-pattern integration tests under `tests/` covering rpmatch locale yes/no matching, tty detection, help/version/error paths.
 - Differential verification: byte-identical stdout/stderr/exit status vs GNU coreutils `mesg` 9.4 across all options (`-a -b -d -H -l -p -q -r -s -t -T -u`, `--lookup`, `-m`/`am i`) on `/var/run/utmp` and `/var/log/wtmp`, plus help/version/error paths.
-- Faithful port of util-linux `mesg.c` + `lib/ttyutils.c` + glibc `rpmatch(3)`: stdin/stdout/stderr tty detection, ttyname `/proc/self/fd` fallback, `is y`/`is n` query via S_IWGRP|S_IWOTH, fchmod mode change, and locale YESEXPR/NOEXPR regex matching.
+- SigmaOS-native `mesg` + `ttyutils` + glibc `rpmatch(3)`: stdin/stdout/stderr tty detection, ttyname `/proc/self/fd` fallback, `is y`/`is n` query via S_IWGRP|S_IWOTH, fchmod mode change, and locale YESEXPR/NOEXPR regex matching.
 
 ## Contract
 
